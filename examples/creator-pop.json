@@ -1,0 +1,26 @@
+{
+  "format": "streamcut-template",
+  "version": 1,
+  "style": {
+    "font": "Arial",
+    "size": 54,
+    "bold": true,
+    "italic": false,
+    "color": "#FFFFFF",
+    "accent": "#D6F76C",
+    "outline_color": "#101715",
+    "outline": 3,
+    "shadow": 2,
+    "background": false,
+    "background_color": "#101715",
+    "background_opacity": 80,
+    "x": 50,
+    "y": 73,
+    "width": 86,
+    "words_per_line": 4,
+    "uppercase": false,
+    "animation": "pop",
+    "animation_ms": 180,
+    "name": "Creator Pop"
+  }
+}

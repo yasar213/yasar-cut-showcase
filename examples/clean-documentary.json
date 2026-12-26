@@ -1,0 +1,26 @@
+{
+  "format": "streamcut-template",
+  "version": 1,
+  "style": {
+    "font": "Arial",
+    "size": 40,
+    "bold": false,
+    "italic": false,
+    "color": "#FFFFFF",
+    "accent": "#D6F76C",
+    "outline_color": "#101715",
+    "outline": 1,
+    "shadow": 2,
+    "background": false,
+    "background_color": "#101715",
+    "background_opacity": 80,
+    "x": 50,
+    "y": 82,
+    "width": 86,
+    "words_per_line": 4,
+    "uppercase": false,
+    "animation": "fade",
+    "animation_ms": 180,
+    "name": "Clean Documentary"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "format": "streamcut-template",
+  "version": 1,
+  "style": {
+    "font": "Arial",
+    "size": 68,
+    "bold": true,
+    "italic": true,
+    "color": "#FFFFFF",
+    "accent": "#FF733E",
+    "outline_color": "#101715",
+    "outline": 3,
+    "shadow": 2,
+    "background": false,
+    "background_color": "#101715",
+    "background_opacity": 80,
+    "x": 50,
+    "y": 73,
+    "width": 86,
+    "words_per_line": 3,
+    "uppercase": true,
+    "animation": "slide-left",
+    "animation_ms": 180,
+    "name": "Sport Impact"
+  }
+}
